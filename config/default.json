@@ -1,0 +1,15 @@
+{
+  "app": {
+    "name": "yds-livive-net",
+    "title": "You Don't Say",
+    "url": "https://yds.livive.net/"
+  },
+  "server": {
+    "port": 5173,
+    "previewPort": 4173
+  },
+  "audio": {
+    "offlineOnly": true,
+    "defaultConversation": "m1-fixture"
+  }
+}
