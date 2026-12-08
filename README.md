@@ -40,6 +40,6 @@ docker compose -f docker/compose.yaml up --build
 - [Concept Narrative (`docs/concept.md`)](docs/concept.md) — core loop, three text channels, and variable-seeded branching model
 - [Configuration (`config/default.json`)](config/default.json) — default runtime settings
 
------
+---
 
 [![Mapped by AI-Atlas](https://getaiatlas.com/api/badge/jpeckenpaugh/yds-livive-net)](https://getaiatlas.com/projects/jpeckenpaugh/yds-livive-net)
